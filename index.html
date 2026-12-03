@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Aaditya Sabharwal — Engineer</title>
-  <meta name="description" content="Robotics & AI Engineer — Building systems that fly, track, and hold up under questioning."/>
+  <title>Aaditya Sabharwal — Robotics & AI Engineer</title>
+  <meta name="description" content="Robotics & AI Engineer — Autonomous robots, Jetson edge perception, predictive maintenance ML, and C++ / ROS 2 systems."/>
   
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <!-- Using aggressive, modern typography -->
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
   
-  <link rel="stylesheet" href="style.css?v=4"/>
+  <link rel="stylesheet" href="style.css?v=5"/>
 
   <!-- GSAP & Three.js CDNs -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
@@ -32,6 +31,7 @@
     <div class="nav-logo">A·S</div>
     <div class="nav-links">
       <a href="#work" class="hover-target">Work</a>
+      <a href="#projects" class="hover-target">Projects</a>
       <a href="https://github.com/Aaditya0815" target="_blank" class="hover-target">GitHub ↗</a>
       <a href="mailto:aadicolumban@gmail.com" class="hover-target nav-cta">Contact</a>
     </div>
@@ -47,11 +47,11 @@
           <div class="title-line"><span class="split-text accent">SABHARWAL</span></div>
         </h1>
         <div class="hero-stats split-text">
-          C++17 PIPELINES • TENSORRT • ROS2 • EMBEDDED AI
+          ROS 2 • TENSORRT • C++17 • EDGE PERCEPTION • PREDICTIVE ML
         </div>
       </div>
       <div class="scroll-prompt">
-        <span class="hover-target">SCROLL TO IGNITE</span>
+        <span class="hover-target">SCROLL TO EXPLORE</span>
         <div class="scroll-line"></div>
       </div>
     </section>
@@ -60,9 +60,9 @@
     <section class="mission panel">
       <div class="mission-text">
         <h2 class="massive-text split-word">SYSTEMS THAT FLY.</h2>
-        <h2 class="massive-text split-word">TRACK.</h2>
-        <h2 class="massive-text split-word accent">AND HOLD UP UNDER QUESTIONING.</h2>
-        <p class="mission-sub split-text">I write C++ first, Python second. No fluff, just raw engineering.</p>
+        <h2 class="massive-text split-word">WALK. SENSE.</h2>
+        <h2 class="massive-text split-word accent">AND HOLD UP UNDER LOAD.</h2>
+        <p class="mission-sub split-text">B.E. Robotics &amp; AI at TIET. Building across embedded firmware, Jetson perception, ROS 2 autonomy, and applied ML.</p>
       </div>
     </section>
 
@@ -72,46 +72,46 @@
         <div class="exp-track">
           
           <div class="exp-panel intro-panel">
-            <h2 class="section-title">THE<br/>CRUCIBLE</h2>
+            <h2 class="section-title">FIELD<br/>WORK</h2>
             <p>Real hardware. Real constraints.</p>
           </div>
 
           <div class="exp-panel role-panel">
-            <div class="role-meta">Mid 2026 — Present</div>
+            <div class="role-meta">Summer 2026</div>
             <h3 class="role-title">IoTechWorld Avigation</h3>
-            <p class="role-desc">Defense Swarm Drone Program. Pivot from GPS-denied VIO to real-time object tracking due to hardware limits.</p>
+            <p class="role-desc">R&amp;D Intern — Autonomous UAV perception. Designed GPS-denied VIO Return-to-Home architecture and deployed real-time TensorRT YOLOv8 + SORT tracking with MAVLink follow control on Jetson Nano &amp; Orin.</p>
             <div class="role-big-stats">
               <div class="stat-block">
                 <span class="stat-val">25.7</span>
-                <span class="stat-lbl">FPS (Nano)</span>
+                <span class="stat-lbl">FPS GUI (Nano)</span>
               </div>
               <div class="stat-block">
                 <span class="stat-val">4.5x</span>
-                <span class="stat-lbl">SIMD Speedup</span>
+                <span class="stat-lbl">NEON Speedup</span>
               </div>
               <div class="stat-block">
-                <span class="stat-val">YOLOv8</span>
+                <span class="stat-val">FP16</span>
                 <span class="stat-lbl">TensorRT</span>
               </div>
             </div>
           </div>
 
           <div class="exp-panel role-panel">
-            <div class="role-meta">Jun 2025 — 6 Weeks</div>
+            <div class="role-meta">Jun – Jul 2025</div>
             <h3 class="role-title">Experiential Learning Centre</h3>
-            <p class="role-desc">Designed & fabricated a Modular Reconfigurable Surveillance Robot.</p>
+            <p class="role-desc">Mechanical &amp; Robotics Intern — Designed and fabricated a Modular Reconfigurable Surveillance Robot in SolidWorks with FEA stress validation and ESP32 differential-drive firmware.</p>
             <div class="role-big-stats">
-              <div class="stat-block">
-                <span class="stat-val">3</span>
-                <span class="stat-lbl">Custom PCBs</span>
-              </div>
               <div class="stat-block">
                 <span class="stat-val">1.8</span>
                 <span class="stat-lbl">FoS (FEA)</span>
               </div>
               <div class="stat-block">
-                <span class="stat-val">C++</span>
-                <span class="stat-lbl">Firmware</span>
+                <span class="stat-val">ESP32</span>
+                <span class="stat-lbl">C++ Control</span>
+              </div>
+              <div class="stat-block">
+                <span class="stat-val">CAD</span>
+                <span class="stat-lbl">SolidWorks</span>
               </div>
             </div>
           </div>
@@ -121,52 +121,70 @@
     </section>
 
     <!-- PROJECTS PARALLAX -->
-    <section class="projects panel">
+    <section class="projects panel" id="projects">
       <div class="proj-container">
-        <h2 class="section-title text-center">ARSENAL</h2>
+        <h2 class="section-title text-center">SELECTED WORK</h2>
         
         <div class="proj-grid">
           
-          <a href="https://github.com/Aaditya0815" target="_blank" class="proj-card hover-target">
+          <a href="https://github.com/Aaditya0815/satdog-quadruped-ros2" target="_blank" class="proj-card hover-target">
             <div class="proj-bg"></div>
             <div class="proj-content">
-              <span class="proj-num">01</span>
-              <h3 class="proj-name">Defense VIO & Tracking</h3>
-              <p class="proj-desc">sqrtVINS • 8-state SORT Kalman • GStreamer NVMM</p>
+              <span class="proj-num">01 · ROBOTICS</span>
+              <h3 class="proj-name">SatDog Quadruped</h3>
+              <p class="proj-desc">8-DOF PLA-CF • ROS 2 Humble • Jetson Orin • Isaac Sim • ESP32</p>
             </div>
           </a>
 
-          <a href="https://github.com/Aaditya0815" target="_blank" class="proj-card hover-target">
+          <a href="https://github.com/Aaditya0815/jetson-uav-vio-tracker" target="_blank" class="proj-card hover-target">
             <div class="proj-bg"></div>
             <div class="proj-content">
-              <span class="proj-num">02</span>
-              <h3 class="proj-name">CAN-bus Anomaly Detection</h3>
-              <p class="proj-desc">Isolation Forest • AUC 0.85 • 40k+ samples</p>
+              <span class="proj-num">02 · EDGE AI &amp; UAV</span>
+              <h3 class="proj-name">Jetson UAV VIO &amp; Tracker</h3>
+              <p class="proj-desc">TensorRT FP16 • 8-State SORT • GStreamer NVMM • MAVLink</p>
             </div>
           </a>
 
-          <a href="https://github.com/Aaditya0815" target="_blank" class="proj-card hover-target">
+          <a href="https://github.com/Aaditya0815/robominds-acoustic-patrol" target="_blank" class="proj-card hover-target">
             <div class="proj-bg"></div>
             <div class="proj-content">
-              <span class="proj-num">03</span>
+              <span class="proj-num">03 · INDUSTRIAL AI</span>
+              <h3 class="proj-name">RoboMinds Patrol</h3>
+              <p class="proj-desc">99.43% AcousticCNN • Zero-Label AdaBN • INT8 • Gazebo 6</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Aaditya0815/jet-engine-rul-prediction" target="_blank" class="proj-card hover-target">
+            <div class="proj-bg"></div>
+            <div class="proj-content">
+              <span class="proj-num">04 · AEROSPACE ML</span>
+              <h3 class="proj-name">Jet Engine RUL ML</h3>
+              <p class="proj-desc">NASA C-MAPSS • -15.3% FD004 RMSE • 15 Tests • Streamlit</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Aaditya0815/drone-routing-engine" target="_blank" class="proj-card hover-target">
+            <div class="proj-bg"></div>
+            <div class="proj-content">
+              <span class="proj-num">05 · C++17 ALGORITHMS</span>
               <h3 class="proj-name">Drone Routing Engine</h3>
-              <p class="proj-desc">Goldman Sachs Hackathon • C++17 • Liang-Barsky Clipping</p>
+              <p class="proj-desc">Goldman Sachs Hackathon • Liang-Barsky NFZ • Scheduling</p>
             </div>
           </a>
 
-          <a href="https://github.com/Aaditya0815/gesture-arm-ros2" target="_blank" class="proj-card hover-target">
+          <a href="https://aaditya0815.github.io/pranasense-tactical-telemetry/" target="_blank" class="proj-card hover-target">
             <div class="proj-bg"></div>
             <div class="proj-content">
-              <span class="proj-num">04</span>
-              <h3 class="proj-name">Gesture ROS2 Arm</h3>
-              <p class="proj-desc">Orangewood Robotics Best Project • 8-pass IK • 1€ filter</p>
+              <span class="proj-num">06 · LIVE 3D SIM + HARDWARE</span>
+              <h3 class="proj-name">PranaSense Telemetry</h3>
+              <p class="proj-desc">High-Altitude HAPE Bioimpedance + SRT Foregrip • WebGL Suite</p>
             </div>
           </a>
 
         </div>
 
         <div class="more-work text-center">
-          <a href="https://github.com/Aaditya0815" class="btn hover-target" target="_blank">VIEW ALL 11 PROJECTS ON GITHUB</a>
+          <a href="https://github.com/Aaditya0815?tab=repositories" class="btn hover-target" target="_blank">VIEW ALL REPOSITORIES ON GITHUB</a>
         </div>
       </div>
     </section>
@@ -174,9 +192,9 @@
     <!-- FOOTER -->
     <section class="footer panel">
       <div class="footer-content">
-        <h2 class="massive-text split-word">READY?</h2>
+        <h2 class="massive-text split-word">LET'S BUILD.</h2>
         <div class="footer-links">
-          <a href="mailto:aadicolumban@gmail.com" class="hover-target">EMAIL ME</a>
+          <a href="mailto:aadicolumban@gmail.com" class="hover-target">EMAIL</a>
           <a href="https://linkedin.com/in/aaditya-sabharwal-128a7322a" target="_blank" class="hover-target">LINKEDIN</a>
           <a href="https://github.com/Aaditya0815" target="_blank" class="hover-target">GITHUB</a>
         </div>
@@ -184,6 +202,6 @@
     </section>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
